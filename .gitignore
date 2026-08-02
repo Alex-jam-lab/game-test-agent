@@ -1,0 +1,29 @@
+# Python 字节码
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 测试缓存与覆盖率
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 运行产物（测试报告与截图，均由程序自动生成）
+report/
+
+# IDE / 编辑器
+.idea/
+.vscode/
+*.swp
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log
